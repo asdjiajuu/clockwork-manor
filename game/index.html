@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE CLOCKWORK MANOR — a point-and-click mystery</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #0a0812; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block; width: min(1280px, 96vw); height: auto;
+    background: #241608; border: 2px solid #5a3a22; border-radius: 6px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6), 0 0 60px rgba(216, 178, 92, 0.12);
+    touch-action: none;
+  }
+  #hint { color: #9a8a6a; font-size: 13px; margin-top: 10px; }
+  #hint b { color: #e8d9b0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game"></canvas>
+  <div id="hint"><b>CLICK</b> to explore &amp; use things &nbsp;·&nbsp; <b>CLICK an item</b>, then click the world to use it &nbsp;·&nbsp; <b>H</b> hint (−50) &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; <b>R</b> restart</div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/rng.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
